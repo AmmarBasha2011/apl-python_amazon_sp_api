@@ -1,0 +1,20 @@
+{
+  "name": "python_amazon_sp_api",
+  "package": "python-amazon-sp-api",
+  "version": "1.0.0",
+  "title": "مكتبة python_amazon_sp_api — مكتبة sp_api للغة APL للغة APL",
+  "description": "مكتبة sp_api للغة APL. كلمات عربية للغة APL تلف حزمة sp_api.",
+  "entry": "python_amazon_sp_api_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "python-amazon-sp-api"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "python_amazon_sp_api"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-python_amazon_sp_api"
+}
