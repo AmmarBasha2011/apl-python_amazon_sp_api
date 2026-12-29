@@ -1,3 +1,5 @@
+Last updated: 2026-12-05
+
 # مكتبة python_amazon_sp_api للغة APL
 
 مكتبة sp_api للغة APL. كلمات عربية للغة APL تلف حزمة Python الحقيقية `sp_api`.
